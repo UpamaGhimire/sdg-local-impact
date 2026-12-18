@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "respondent": "Person 1",
+    "location": "Ward 2",
+    "problem": "Improper garbage management",
+    "category": "Factory",
+    "suggestion": "Ensure proper and regular garbage collection by the muncipality",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 2,
+    "respondent": "Person 2",
+    "location": "Ward 2",
+    "problem": "Lack of public parks",
+    "category": "Recreation",
+    "suggestion": "The municipality should build public parks for the childern and the elderly people",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 3,
+    "respondent": "Person 3",
+    "location": "Ward 2",
+    "problem": "Lack of public bus services",
+    "category": "Transportation",
+    "suggestion": "Increase the no of public buses and ensure they run on time",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 4,
+    "respondent": "Person 4",
+    "location": "Ward 5",
+    "problem": "Emergency medicine, sanitary pads and diapers are not available at a reasonable price",
+    "category": "Health",
+    "suggestion": "Good-quality medicine and sanitary pads should be available in a reasonable price",
+    "date": "2026-12-17"
+  },
+  {
+   "id": 5,
+    "respondent": "Person 5",
+    "location": "Ward 5",
+    "problem": "Improper garbage management",
+    "category": "Factory",
+    "suggestion": "Ensure proper and regular garbage collection by the muncipality",
+    "date": "2026-12-17" 
+  },
+  {
+    "id": 6,
+    "respondent": "Person 6",
+    "location": "Ward 2",
+    "problem": "Not Specified",
+    "category": "Public Facilities",
+    "suggestion": "Waste management should be improved ",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 7,
+    "respondent": "Person 7",
+    "location": "Ward 2",
+    "problem": "Road condition is very poor ",
+    "category": "Roads",
+    "suggestion": "Repair damaged roads and fill potholes. Construct proper drainage system to prevent waterlogging.",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 8,
+    "respondent": "Person 8",
+    "location": "Ward 2",
+    "problem": "Not Specified",
+    "category": "Public Facilities",
+    "suggestion": "she suggest to add a public pake in the community",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 9,
+    "respondent": "Person 9",
+    "location": "Ward 2",
+    "problem": "Streetlights are not working properly and not enough streetlights in some areas",
+    "category": "Lights",
+    "suggestion": "Add more streetlights in those area and repair the existing streetlights",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 10,
+    "respondent": "Person 10",
+    "location": "Ward 2",
+    "problem": "Safety for childern and women is not secured",
+    "category": "Safety",
+    "suggestion": "Transportation for the girls should be sepreate and there should be CCTV in each and every streets",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 11,
+    "respondent": "Person 11",
+    "location": "Ward 2",
+    "problem": "poor maintaince of public spaces",
+    "category": "Maintenance",
+    "suggestion": "Ensure proper maintenance of public spaces and faculties ",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 1,
+    "respondent": "Person 1",
+    "location": "Ward 2",
+    "problem": "Improper garbage management",
+    "category": "Factory",
+    "suggestion": "Ensure proper and regular garbage collection by the muncipality",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 2,
+    "respondent": "Person 2",
+    "location": "Ward 2",
+    "problem": "Lack of public parks",
+    "category": "Recreation",
+    "suggestion": "The municipality should build public parks for the childern and the elderly people",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 3,
+    "respondent": "Person 3",
+    "location": "Ward 2",
+    "problem": "Lack of public bus services",
+    "category": "Transportation",
+    "suggestion": "Increase the no of public buses and ensure they run on time",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 4,
+    "respondent": "Person 4",
+    "location": "Ward 5",
+    "problem": "Emergency medicine, pads and diapers shold be in a reasonable price",
+    "category": "Health",
+    "suggestion": "Good quality medicine and pads should be available in a reasonable price",
+    "date": "2026-12-17"
+  },
+  {
+   "id": 5,
+    "respondent": "Person 5",
+    "location": "Ward 5",
+    "problem": "Improper garbage management",
+    "category": "Factory",
+    "suggestion": "Ensure proper and regular garbage collection by the muncipality",
+    "date": "2026-12-17" 
+  },
+  {
+    "id": 6,
+    "respondent": "Person 6",
+    "location": "Ward 2",
+    "problem": "Not Specified",
+    "category": "Public Facilities",
+    "suggestion": "Waste management should be improved ",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 7,
+    "respondent": "Person 7",
+    "location": "Ward 2",
+    "problem": "Road condition is very poor ",
+    "category": "Roads",
+    "suggestion": "Repair damaged roads and fill potholes. Construct proper drainage system to prevent waterlogging.",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 8,
+    "respondent": "Person 8",
+    "location": "Ward 2",
+    "problem": "Not Specified",
+    "category": "Public Facilities",
+    "suggestion": "she suggest to add a public pake in the community",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 9,
+    "respondent": "Person 9",
+    "location": "Ward 2",
+    "problem": "Streetlights are not working properly and not enough streetlights in some areas",
+    "category": "Lights",
+    "suggestion": "Add more streetlights in those area and repair the existing streetlights",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 10,
+    "respondent": "Person 10",
+    "location": "Ward 2",
+    "problem": "Safety for childern and women is not secured",
+    "category": "Safety",
+    "suggestion": "Transportation for the girls should be sepreate and there should be CCTV in each and every streets",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 12,
+    "respondent": "Person 12",
+    "location": "Ward 2",
+    "problem": "Not Specified",
+    "category": "Transportation",
+    "suggestion": "Improve traffic management and provide proper parking facilities",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 13,
+    "respondent": "Person 13",
+    "location": "Ward 5",
+    "problem": "Lack of proper foothpaths",
+    "category": "Infrastructure",
+    "suggestion": "Construct a proper foothpath and maintain it properlly",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 14,
+    "respondent": "Person 14",
+    "location": "Ward 2",
+    "problem": "Lack of public dustbins",
+    "category": "Waste management",
+    "suggestion": "The municipality should provide sufficient dustbins in public places, near roadsides and in other commanly used areas.",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 15,
+    "respondent": "Person 15",
+    "location": "Ward 2",
+    "problem": "Air pollution ",
+    "category": "Environment",
+    "suggestion": "Control vehicle and factory emissions, manage construction dust and plant more trees.",
+    "date": "2026-12-17"
+  }
+]

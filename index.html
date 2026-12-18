@@ -1,0 +1,253 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sustainable Cities and Communities | SDG 11</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Sustainable Cities and Communities</h1>
+            <p>Building a better, safer and sustainable community</p>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About SDG 11</a></li>
+            <li><a href="#problems">Community Problems</a></li>
+            <li><a href="#suggestions">Solutions</a></li>
+            <li><a href="#survey">Survey</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Let's Build a Sustainable Community</h2>
+
+            <p>
+                MY project focuses on identifying problems in our local
+                community and finding possible solutions to make our
+                cities and communities inclusive, safe, resilient and sustainable.
+            </p>
+
+            <a href="#problems" class="btn">Explore Community Problems</a>
+        </div>
+    </section>
+
+    <!-- About SDG 11 -->
+    <section id="about" class="container">
+        <h2>About Sustainable Development Goal 11</h2>
+
+        <p>
+            Sustainable Development Goal 11 (SDG 11) aims to make cities
+            and human settlements inclusive, safe, resilient and sustainable.
+            It focuses on improving public transportation, waste management,
+            housing, public spaces and environmental conditions.
+        </p>
+
+        <p>
+            Through this project, we collected information from local
+            residents to understand the problems they face in their
+            everyday lives.
+        </p>
+    </section>
+
+    <!-- Project Objectives -->
+    <section class="objectives">
+        <div class="container">
+            <h2>Objectives of the Project</h2>
+
+            <ul>
+                <li>Identify major problems in the local community.</li>
+                <li>Collect opinions and suggestions from local residents.</li>
+                <li>Understand the importance of sustainable development.</li>
+                <li>Suggest possible solutions to community problems.</li>
+                <li>Promote a clean, safe and healthy environment.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Community Problems -->
+    <section id="problems" class="container">
+        <h2>Problems Identified in Our Community</h2>
+
+        <p>
+            The following problems were identified through interviews
+            and observations of local residents.
+        </p>
+
+        <!-- Search and Filter -->
+        <div class="filters">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search community problems..."
+            >
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Waste Management">Waste Management</option>
+                <option value="Transportation">Transportation</option>
+                <option value="Infrastructure">Infrastructure</option>
+                <option value="Environment">Environment</option>
+                <option value="Public Facilities">Public Facilities</option>
+            </select>
+
+            <select id="sortOrder">
+                <option value="default">Default Order</option>
+                <option value="ascending">Oldest First</option>
+                <option value="descending">Newest First</option>
+            </select>
+
+        </div>
+
+        <!-- Problems will be displayed using JavaScript -->
+        <div id="problemList" class="problem-list">
+            <p>Loading community problems...</p>
+        </div>
+    </section>
+
+    <!-- Suggestions -->
+    <section id="suggestions" class="container">
+        <h2>Possible Solutions and Suggestions</h2>
+
+        <div class="solution-list">
+
+            <div class="solution-card">
+            <img src="waste-management.png"
+             alt="Waste Management">
+
+            <h3>Improved Waste Management</h3>
+            <p>Proper waste collection, recycling and
+            placement of dustbins can help maintain
+            a clean and healthy environment.</p>
+            </div>
+
+            <div class="solution-card">
+            <img src="transportation.png"
+             alt="Improved Transportation">
+
+            <h3>Improved Public Transportation</h3>
+            <p>Providing regular and accessible public
+            bus services can make travelling easier
+            for community members.</p>
+            </div>
+
+           <div class="solution-card">
+           <img src="better-road-conditions.png"
+             alt="Better Road Conditions">
+
+             <h3>Better Road Conditions</h3>
+            <p>Regular road maintenance and proper
+            construction can provide safer and
+            smoother transportation.</p>
+            </div>
+
+            <div class="solution-card">
+            <img src="park.png"
+            alt="Public park and walking pathway">
+
+            <h3>Public Parks and Green Spaces</h3>
+
+            <p>Developing and maintaining public parks
+             provides residents with clean and healthy
+             recreational spaces.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Survey Section -->
+    <section id="survey" class="container">
+        <h2>Community Survey</h2>
+
+        <p>
+            We collected responses from 15 local residents through
+            interviews and digital devices to identify the major
+            challenges faced by the community.
+        </p>
+
+        <h3>Share a Community Problem</h3>
+
+        <form id="problemForm">
+
+            <label for="respondent">Respondent Name:</label>
+            <input
+                type="text"
+                id="respondent"
+                placeholder="Enter respondent name"
+                required
+            >
+
+            <label for="location">Location / Ward:</label>
+            <input
+                type="text"
+                id="location"
+                placeholder="Enter location or ward number"
+                required
+            >
+
+            <label for="problem">Community Problem:</label>
+            <textarea
+                id="problem"
+                placeholder="Describe the problem"
+                required
+            ></textarea>
+
+            <label for="category">Category:</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Waste Management">Waste Management</option>
+                <option value="Transportation">Transportation</option>
+                <option value="Infrastructure">Infrastructure</option>
+                <option value="Environment">Environment</option>
+                <option value="Public Facilities">Public Facilities</option>
+            </select>
+
+            <label for="suggestion">Your Suggestion:</label>
+            <textarea
+                id="suggestion"
+                placeholder="Suggest a possible solution"
+                required
+            ></textarea>
+
+            <button type="submit">Submit Problem</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>Sustainable Cities and Communities</h3>
+
+            <p>
+                Working together for a cleaner, safer and more
+                sustainable future.
+            </p>
+
+            <p>Project Based on UN Sustainable Development Goal 11</p>
+
+            <p>&copy; 2026 Sustainable Community Project</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

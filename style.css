@@ -1,0 +1,253 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #FAF7FF;
+    color: #383044;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background-color: #6B4E9B;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Navigation */
+nav {
+    background-color: #49336F;
+    padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #E1CFFF;
+}
+
+/* Home Section */
+.hero {
+    background-color: #EDE3FF;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    color: #6B4E9B;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #8064B5;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Common Sections */
+section {
+    padding: 45px 0;
+}
+
+section h2 {
+    color: #6B4E9B;
+    margin-bottom: 20px;
+}
+
+/* Objectives */
+.objectives {
+    background-color: #F0E9FC;
+}
+
+.objectives ul {
+    padding-left: 25px;
+}
+
+/* Search and Filter */
+.filters {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D5C5EA;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.filters input {
+    flex: 2;
+    min-width: 200px;
+}
+
+.filters select {
+    flex: 1;
+    min-width: 160px;
+}
+
+/* Problem Cards */
+.problem-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.problem-card,
+.solution-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(107, 78, 155, 0.12);
+    transition: 0.3s;
+}
+
+.problem-card:hover,
+.solution-card:hover {
+    transform: translateY(-5px);
+}
+
+.problem-card h3,
+.solution-card h3 {
+    color: #8064B5;
+    margin-bottom: 10px;
+}
+
+/* Solutions Section */
+.solution-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.solution-card {
+    width: 100%;
+    min-width: 0;
+    padding: 18px;
+    overflow: hidden;
+}
+
+/* Solution Images */
+.solution-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Survey Form */
+#problemForm {
+    max-width: 650px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(107, 78, 155, 0.12);
+}
+
+#problemForm label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+#problemForm button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #8064B5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#problemForm button:hover,
+.btn:hover {
+    background-color: #49336F;
+}
+
+/* Footer */
+footer {
+    background-color: #49336F;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .solution-list {
+        grid-template-columns: 1fr;
+    }
+
+    .solution-card img {
+        height: 180px;
+    }
+}
